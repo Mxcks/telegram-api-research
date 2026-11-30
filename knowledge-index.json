@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topics": [
+    {
+      "id": "publication-rules",
+      "title": "Publication rules",
+      "path": "CONTRIBUTING.md",
+      "summary": "Public content scope, redaction, fictional use cases, and the API test exclusion.",
+      "keywords": [
+        "privacy",
+        "redaction",
+        "sensitive information",
+        "fictional examples",
+        "API tests"
+      ]
+    },
+    {
+      "id": "research-note-template",
+      "title": "Research note template",
+      "path": "templates/research-note.md",
+      "summary": "Copyable format for documenting one source-backed Telegram Bot API question.",
+      "keywords": [
+        "contribute",
+        "template",
+        "question",
+        "answer",
+        "source"
+      ]
+    }
+  ]
+}

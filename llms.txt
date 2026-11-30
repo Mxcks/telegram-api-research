@@ -1,0 +1,6 @@
+# Telegram Bot API Research
+
+> General Bot API research with fictional use cases. API tests are outside scope.
+
+- [Publication rules](CONTRIBUTING.md): scope, privacy rules, and what to review before publishing.
+- [Topic index](knowledge-index.json): JSON entries with summaries and search terms. Load only the linked file for the matching topic.
